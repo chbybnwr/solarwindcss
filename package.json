@@ -1,7 +1,7 @@
 {
   "name": "solarwindcss",
   "version": "0.37.10",
-  "description": "Design tokens for Vicinage & StyleX",
+  "description": "Design tokens and utilities for StyleDeck & StyleX",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -14,9 +14,12 @@
   "funding": "https://github.com/sponsors/chbybnwr",
   "keywords": [
     "css",
+    "design",
     "solarwindcss",
+    "styledeck",
     "stylex",
-    "vicinage"
+    "tokens",
+    "utilities"
   ],
   "type": "module",
   "style": "./dist/index.css",
