@@ -9,7 +9,6 @@ const viteConfig = async () => {
 
   return {
     plugins: [
-      // eslint-disable-next-line import-x/no-named-as-default-member
       stylex.vite({
         aliases: {
           '#/*': path.resolve(import.meta.dirname, './src/*'),
@@ -27,6 +26,7 @@ const viteConfig = async () => {
 
     build: {
       outDir: 'test-build/',
+      minify: false,
       lib: {
         formats: ['es'],
         entry: Object.fromEntries(
@@ -35,7 +35,10 @@ const viteConfig = async () => {
 
             ...utilities
               .filter(
-                (name) => name.endsWith('.ts') && !name.endsWith('.spec.ts'),
+                (name) =>
+                  name.endsWith('.ts') &&
+                  !name.endsWith('.spec.ts') &&
+                  !name.endsWith('.spec-d.ts'),
               )
               .map((name) => [
                 `utilities/${name.replaceAll('.ts', '')}`,
@@ -44,7 +47,10 @@ const viteConfig = async () => {
 
             ...tokens
               .filter(
-                (name) => name.endsWith('.ts') && !name.endsWith('.spec.ts'),
+                (name) =>
+                  name.endsWith('.ts') &&
+                  !name.endsWith('.spec.ts') &&
+                  !name.endsWith('.spec-d.ts'),
               )
               .map((name) => [
                 `tokens/${name.replaceAll('.ts', '')}`,

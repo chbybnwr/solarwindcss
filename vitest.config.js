@@ -15,6 +15,10 @@ const vitestConfig = {
       '**/*.spec.{js,jsx,ts,tsx,mjs,mjsx,mtsx,cjs}',
       '**/*.error.spec-d.{js,jsx,ts,tsx,mjs,mjsx,mtsx,cjs}',
     ],
+    typecheck: {
+      enabled: true,
+      tsconfig: './tsconfig.test.json',
+    },
   },
 }
 
