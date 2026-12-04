@@ -25,11 +25,7 @@ const animationName = defineVars({
     },
   }),
   bounce: keyframes({
-    '0%': {
-      animationTimingFunction: 'cubic-bezier(0.8, 0, 1, 1)',
-      transform: 'translateY(-25%)',
-    },
-    '100%': {
+    '0%, 100%': {
       animationTimingFunction: 'cubic-bezier(0.8, 0, 1, 1)',
       transform: 'translateY(-25%)',
     },
