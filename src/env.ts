@@ -9,6 +9,7 @@ export {
 function spacing<T extends Multiplier | (number & {})>(
   multiplier: T,
 ): `calc(${T} * 0.25rem)` {
+  // eslint-disable-next-line @typescript-eslint/restrict-template-expressions
   return `calc(${multiplier} * 0.25rem)`
 }
 

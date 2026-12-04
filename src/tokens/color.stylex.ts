@@ -1,4 +1,3 @@
-/* eslint-disable max-lines */
 export { color }
 
 const color = defineConsts({
