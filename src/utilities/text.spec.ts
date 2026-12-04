@@ -1,11 +1,11 @@
-describe('textSize', () => {
+describe('text', () => {
   it('matches snapshot', () => {
-    expect(textSize).toMatchSnapshot()
+    expect(text).toMatchSnapshot()
   })
 })
 
 import { describe } from 'vitest'
 import { expect } from 'vitest'
 import { it } from 'vitest'
-import { textSize } from '#/utilities/text-size'
+import { text } from '#/utilities/text'
 //

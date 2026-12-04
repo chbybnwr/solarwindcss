@@ -1,70 +1,70 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`textSize > matches snapshot 1`] = `
+exports[`text > matches snapshot 1`] = `
 {
   "2xl": {
     "$$css": true,
-    "kGuDYH": "x1g2rr2u",
+    "kGuDYH": "xngnso2",
     "kLWn49": "x15a744u",
   },
   "3xl": {
     "$$css": true,
-    "kGuDYH": "x13ni22t",
+    "kGuDYH": "xcg35fi",
     "kLWn49": "x1vz3sv3",
   },
   "4xl": {
     "$$css": true,
-    "kGuDYH": "x6iwor2",
+    "kGuDYH": "xdhfpv1",
     "kLWn49": "x1tsbd9n",
   },
   "5xl": {
     "$$css": true,
-    "kGuDYH": "xvtb0i",
+    "kGuDYH": "x8cw2a4",
     "kLWn49": "xo5v014",
   },
   "6xl": {
     "$$css": true,
-    "kGuDYH": "xmtxfu7",
+    "kGuDYH": "xvzvg7y",
     "kLWn49": "xo5v014",
   },
   "7xl": {
     "$$css": true,
-    "kGuDYH": "x1p2ah5u",
+    "kGuDYH": "xe20n8i",
     "kLWn49": "xo5v014",
   },
   "8xl": {
     "$$css": true,
-    "kGuDYH": "x3myzej",
+    "kGuDYH": "xybftwd",
     "kLWn49": "xo5v014",
   },
   "9xl": {
     "$$css": true,
-    "kGuDYH": "xdmcksh",
+    "kGuDYH": "x1qr8tbi",
     "kLWn49": "xo5v014",
+  },
+  "base": {
+    "$$css": true,
+    "kGuDYH": "x1jchvi3",
+    "kLWn49": "x1evy7pa",
   },
   "lg": {
     "$$css": true,
-    "kGuDYH": "x1kab52f",
+    "kGuDYH": "x1c3i2sq",
     "kLWn49": "x1oilras",
-  },
-  "md": {
-    "$$css": true,
-    "kGuDYH": "x1t9r3lj",
-    "kLWn49": "xwgoe2c",
   },
   "sm": {
     "$$css": true,
-    "kGuDYH": "x1wlzpfc",
+    "kGuDYH": "xkpwil5",
     "kLWn49": "xp7d87r",
   },
   "xl": {
     "$$css": true,
-    "kGuDYH": "x19qyd0e",
+    "kGuDYH": "x1603h9y",
     "kLWn49": "x1gs2z5x",
   },
   "xs": {
     "$$css": true,
-    "kGuDYH": "xd28oer",
+    "kGuDYH": "xboafo0",
     "kLWn49": "x1en42ez",
   },
 }
