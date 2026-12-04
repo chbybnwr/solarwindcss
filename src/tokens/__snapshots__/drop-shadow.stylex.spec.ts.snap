@@ -1,0 +1,12 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`dropShadow > matches snapshot 1`] = `
+{
+  "2xl": "drop-shadow(0 25px 25px var(--sw-drop-shadow-color, rgb(0 0 0 / 0.15)))",
+  "lg": "drop-shadow(0 4px 4px var(--sw-drop-shadow-color, rgb(0 0 0 / 0.15)))",
+  "md": "drop-shadow(0 3px 3px var(--sw-drop-shadow-color, rgb(0 0 0 / 0.12)))",
+  "sm": "drop-shadow(0 1px 2px var(--sw-drop-shadow-color, rgb(0 0 0 / 0.15)))",
+  "xl": "drop-shadow(0 9px 7px var(--sw-drop-shadow-color, rgb(0 0 0 / 0.1)))",
+  "xs": "drop-shadow(0 1px 1px var(--sw-drop-shadow-color, rgb(0 0 0 / 0.05)))",
+}
+`;

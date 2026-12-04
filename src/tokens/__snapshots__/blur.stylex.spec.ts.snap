@@ -1,0 +1,13 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`blur > matches snapshot 1`] = `
+{
+  "2xl": "blur(40px)",
+  "3xl": "blur(64px)",
+  "lg": "blur(16px)",
+  "md": "blur(12px)",
+  "sm": "blur(8px)",
+  "xl": "blur(24px)",
+  "xs": "blur(4px)",
+}
+`;
