@@ -12,7 +12,7 @@ const eslintConfig = defineConfig([
     name: 'js',
     files: ['**/*.{js,jsx,ts,tsx,mjs,mjsx,mtsx,cjs}'],
     plugins: { js: jsPlugin },
-    extends: ['js/all'],
+    extends: [jsPlugin.configs.recommended],
     languageOptions: {
       globals: globals.browser,
     },
@@ -117,7 +117,7 @@ const eslintConfig = defineConfig([
   {
     name: 'vitest',
     files: ['**/*.{test,spec}*.{js,jsx,ts,tsx,mjs,mjsx,mtsx,cjs}'],
-    extends: [vitestPlugin.configs.all],
+    extends: [vitestPlugin.configs.recommended],
     settings: {
       vitest: {
         typecheck: true,
