@@ -9,8 +9,8 @@ const { lineClamped, notLineClamped } = create({
    * ```tsx
    * <div
    *   styleDeck={[
-   *     [lineClamped, { WebkitLineClamp: 3 }],
-   *     { color: 'red' }
+   *     lineClamped,
+   *     { WebkitLineClamp: 3 },
    *   ]}
    * />
    * ```
