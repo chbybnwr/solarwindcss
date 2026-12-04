@@ -1,0 +1,56 @@
+@property --sw-box-shadow-color {
+  syntax: '*';
+  inherits: false;
+}
+
+@property --sw-box-shadow-inset-color {
+  syntax: '*';
+  inherits: false;
+}
+
+@property --sw-box-shadow-ring-width {
+  syntax: '*';
+  inherits: false;
+}
+
+@property --sw-box-shadow-ring-color {
+  syntax: '*';
+  inherits: false;
+}
+
+@property --sw-box-shadow-inset-ring-width {
+  syntax: '*';
+  inherits: false;
+}
+
+@property --sw-box-shadow-inset-ring-color {
+  syntax: '*';
+  inherits: false;
+}
+
+@property --sw-drop-shadow-color {
+  syntax: '*';
+  inherits: false;
+}
+
+@property --sw-text-shadow-color {
+  syntax: '*';
+  inherits: false;
+}
+
+@supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or
+  ((-moz-orient: inline) and (not (color: rgb(from red r g b)))) {
+  *,
+  ::before,
+  ::after,
+  ::backdrop {
+    --sw-box-shadow-color: initial;
+    --sw-box-shadow-inset-color: initial;
+    --sw-box-shadow-ring-width: initial;
+    --sw-box-shadow-ring-color: initial;
+    --sw-box-shadow-inset-ring-width: initial;
+    --sw-box-shadow-inset-ring-color: initial;
+    --sw-drop-shadow-color: initial;
+    --sw-text-shadow-color: initial;
+  }
+}
