@@ -1,12 +1,9 @@
-export { spin }
-export { ping }
-export { pulse }
-export { bounce }
+export { animate }
 
 import { animationName } from '../tokens/animation-name.stylex'
 import { create } from '@stylexjs/stylex'
 
-const { spin, ping, pulse, bounce } = create({
+const animate = create({
   spin: {
     animationDuration: '1s',
     animationIterationCount: 'infinite',
