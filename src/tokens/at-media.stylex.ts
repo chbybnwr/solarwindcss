@@ -1,18 +1,13 @@
-export { atMedia }
+export {
+  atMedia,
+  type AtMedia,
+  //
+}
 
-const atMedia = defineConsts({
-  sm: '@media (width >= 40rem)',
-  md: '@media (width >= 48rem)',
-  lg: '@media (width >= 64rem)',
-  xl: '@media (width >= 80rem)',
-  '2xl': '@media (width >= 96rem)',
+const atMedia: AtMedia = defineConsts({})
 
-  'max-sm': '@media (width < 40rem)',
-  'max-md': '@media (width < 48rem)',
-  'max-lg': '@media (width < 64rem)',
-  'max-xl': '@media (width < 80rem)',
-  'max-2xl': '@media (width < 96rem)',
-} as const)
+// eslint-disable-next-line @typescript-eslint/no-empty-object-type
+interface AtMedia {}
 
 import { defineConsts } from '@stylexjs/stylex'
 //
