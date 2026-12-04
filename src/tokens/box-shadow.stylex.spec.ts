@@ -4,7 +4,6 @@ describe('boxShadow', () => {
   })
 })
 
-
 import { boxShadow } from '#/tokens/box-shadow.stylex'
 import { describe } from 'vitest'
 import { expect } from 'vitest'
