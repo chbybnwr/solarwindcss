@@ -40,6 +40,8 @@ const borderRadius = defineConsts({
    * ~32px
    */
   '4xl': '2rem',
+
+  full: 'calc(infinity * 1px)',
 } as const)
 
 import { defineConsts } from '@stylexjs/stylex'
